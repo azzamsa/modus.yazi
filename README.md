@@ -8,7 +8,7 @@
 
 ## 👀 Preview
 
-<img src="https://github.com/user-attachments/assets/51b9a15b-ad9a-4f7c-80b5-44b04864ba21" width="600" />
+<img src="preview.png" width="600" />
 
 ## ✨ Features
 
